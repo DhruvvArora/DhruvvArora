@@ -1,10 +1,10 @@
 <h2 align="center">Dhruv Arora</h2>
 
 <p align="center">
-  Software Engineer &nbsp;·&nbsp; MS Computer Science, Illinois Institute of Technology (May 2026)<br/>
+  Software Engineer &nbsp;·&nbsp; MS Computer Science<br/>
   Building AI-powered systems and full-stack applications<br/><br/>
   <a href="mailto:darora.work@gmail.com">darora.work@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/arora-dhruvv">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/arora-dhruvv">LinkedIn</a> &nbsp;
 </p>
 
 ---
