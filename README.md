@@ -50,17 +50,13 @@
 
 ## Experience
 
-**Software Engineer Intern** &nbsp;·&nbsp; BitStack Technologies &nbsp;·&nbsp; Feb 2026 – Present  
-Shipped 10+ features across React.js and Java, owning full-stack delivery from API design through UI across four platform modules.
+**Software Engineer Intern** &nbsp;·&nbsp; BitStack Technologies &nbsp;·&nbsp; March 2026 – Present  
 
 **Software Engineer Intern** &nbsp;·&nbsp; Illinois Housing Development Authority &nbsp;·&nbsp; Jun – Dec 2025  
-Architected 20+ CI/CD pipelines on Azure DevOps and automated SSIS deployments, cutting deployment time by 33% across enterprise .NET applications.
 
 **Software Engineer** &nbsp;·&nbsp; Nand Jashoda Pvt. Ltd. &nbsp;·&nbsp; May 2023 – Jul 2024  
-Built and deployed a full-stack e-commerce platform with Razorpay integration serving 200+ customers, increasing order volume by 14%.
 
 **Software Engineer Intern** &nbsp;·&nbsp; Elecon Engineering Company &nbsp;·&nbsp; Dec 2022 – Apr 2023  
-Built a type-safe issue tracking and project management platform used by 20+ engineers across collaborative engineering workflows.
 
 ---
 
