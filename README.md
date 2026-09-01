@@ -56,7 +56,7 @@
 
 **Software Engineer** &nbsp;·&nbsp; Nand Jashoda Pvt. Ltd. &nbsp;·&nbsp; May 2023 – Jul 2024  
 
-**Software Engineer Intern** &nbsp;·&nbsp; Elecon Engineering Company &nbsp;·&nbsp; Dec 2022 – Apr 2023  
+**Software Engineer Intern** &nbsp;·&nbsp; Elecon Engineering Company &nbsp;·&nbsp; Jan 2023 – Apr 2023  
 
 ---
 
